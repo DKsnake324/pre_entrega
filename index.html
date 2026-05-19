@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fastener SRL - Sistemas de Fijación Industrial</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Fastener SRL</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#resenas">Clientes</a></li>
+                <li><a href="#contacto">Cotizaciones</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio">
+            <h2>Especialistas en Fijaciones</h2>
+            <p>Distribución mayorista y minorista de bulonería estándar y especial. Abastecemos a industrias, talleres y proyectos de construcción en toda la Argentina con la más alta calidad en materiales de sujeción. Mirá nuestro video institucional sobre procesos de control de calidad.</p>
+            
+            <!-- CONTENIDO MULTIMEDIA: Video Institucional en un iframe -->
+            <div class="video-contenedor">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section id="productos">
+            <h2>Líneas de Catálogo</h2>
+            <div class="contenedor-flex">
+                
+                <!-- Tarjeta 1 con Imagen -->
+                <div class="tarjeta-producto">
+                    <img src="https://images.unsplash.com/photo-1610911739504-20a23e9b0487?q=80&w=400" alt="Bulones de alta resistencia" style="width: 100%; height: 160px; object-fit: cover; border-radius: 4px; margin-bottom: 15px;">
+                    <h3>Bulones de Alta Resistencia</h3>
+                    <p>Bulonería hexagonal Grado 5 y Grado 8, milimétricos y en pulgadas. Ideales para exigencia mecánica y estructural pesada.</p>
+                </div>
+                
+                <!-- Tarjeta 2 con Imagen -->
+                <div class="tarjeta-producto">
+                    <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?q=80&w=400" alt="Fijaciones de acero inoxidable" style="width: 100%; height: 160px; object-fit: cover; border-radius: 4px; margin-bottom: 15px;">
+                    <h3>Fijaciones de Acero Inoxidable</h3>
+                    <p>Tornillos, tuercas y arandelas en AISI 304 y 316. Máxima resistencia a la corrosión para la industria química y naval.</p>
+                </div>
+                
+                <!-- Tarjeta 3 con Imagen -->
+                <div class="tarjeta-producto">
+                    <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?q=80&w=400" alt="Tornillería autoperforante" style="width: 100%; height: 160px; object-fit: cover; border-radius: 4px; margin-bottom: 15px;">
+                    <h3>Tornillería Autoperforante</h3>
+                    <p>Línea completa para construcción en seco, perfiles metálicos y fijación de chapas. Punta aguja y punta mecha cincelada.</p>
+                </div>
+                
+            </div>
+        </section>
+
+        <section id="resenas">
+            <h2>Opiniones de Industrias y Talleres</h2>
+            <div class="contenedor-grid">
+                <div class="item-resena">"Excelente stock en bulones métricos de alta resistencia. Despacharon el pedido a Rosario el mismo día que transferimos." - Metalúrgica Norte</div>
+                <div class="item-resena">"La atención de los asesores por WhatsApp es impecable. Te cotizan listas largas de materiales en minutos." - Herrajes del Centro</div>
+                <div class="item-resena">"Muy buena calidad el acero inoxidable que manejan, los certificados de material vinieron todos en orden." - Juan Carlos M.</div>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>Solicitud de Cotización</h2>
+            <form action="https://formspree.io/f/tu_id_formspree" method="POST" class="formulario">
+                <label for="nombre">Razón Social / Nombre</label>
+                <input type="text" id="nombre" name="name" required>
+
+                <label for="email">Correo Electrónico</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="mensaje">Detalle de la orden (Medidas, roscas, cantidades)</label>
+                <textarea id="mensaje" name="message" required></textarea>
+
+                <button type="submit">Enviar Pedido</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Fastener SRL - Bulonería Industrial. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
